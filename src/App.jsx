@@ -71,7 +71,6 @@ function App() {
       <h2 className="text-2xl text-green-700 text-center font-extrabold my-10">
         React Core Concepts(Tasks)
       </h2>
-
       {/* task 1 */}
       {/* <Counter></Counter> */}
       <div className="border rounded mx-50 text-center py-5 bg-gray-200">
